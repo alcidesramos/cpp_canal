@@ -1,0 +1,4 @@
+../Core/Librerias/uart.c:15:6:uartx_write	1
+../Core/Librerias/uart.c:21:6:uartx_write_text	2
+../Core/Librerias/uart.c:29:9:uartx_read	1
+../Core/Librerias/uart.c:38:6:uartx_read_text	3

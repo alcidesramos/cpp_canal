@@ -1,0 +1,4 @@
+../Core/Librerias/uart.c:15:6:uartx_write	16	static
+../Core/Librerias/uart.c:21:6:uartx_write_text	16	static
+../Core/Librerias/uart.c:29:9:uartx_read	24	static
+../Core/Librerias/uart.c:38:6:uartx_read_text	32	static

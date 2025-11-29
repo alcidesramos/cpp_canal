@@ -1,0 +1,4 @@
+../Core/Librerias/operaciones.cpp:12:1:Calculadora::Calculadora()	1
+../Core/Librerias/operaciones.cpp:17:5:int Calculadora::suma(int, int)	1
+../Core/Librerias/operaciones.cpp:22:5:int Calculadora::resta(int, int)	1
+../Core/Librerias/operaciones.cpp:27:5:int Calculadora::multiplica(int, int)	1
